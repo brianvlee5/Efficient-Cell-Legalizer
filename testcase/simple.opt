@@ -1,0 +1,2 @@
+Banking_Cell: FF_1 FF_2 --> FF_2_0 60 30 15 20
+Banking_Cell: FF_3 FF_2_0 --> FF_2_1 100 60 25 20

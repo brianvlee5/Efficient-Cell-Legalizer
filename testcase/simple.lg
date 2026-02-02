@@ -1,0 +1,22 @@
+Alpha 10000
+Beta 1
+DieSize 0 0 200 120
+FF_1 100 30 10 30 NOTFIX
+FF_2 130 50 40 20 NOTFIX
+FF_3 115 60 10 10 NOTFIX
+FF_4 70 50 10 40 NOTFIX
+FF_5 30 10 40 30 NOTFIX
+FF_6 20 100 30 20 NOTFIX
+C_1 80 70 10 10 FIX
+PlacementRows 0 0 1 10 200 
+PlacementRows 0 10 1 10 200 
+PlacementRows 0 20 1 10 200 
+PlacementRows 0 30 1 10 200 
+PlacementRows 0 40 1 10 200 
+PlacementRows 0 50 1 10 200 
+PlacementRows 0 60 1 10 200 
+PlacementRows 0 70 1 10 200 
+PlacementRows 0 80 1 10 200 
+PlacementRows 0 90 1 10 200 
+PlacementRows 0 100 1 10 200 
+PlacementRows 0 110 1 10 200 
